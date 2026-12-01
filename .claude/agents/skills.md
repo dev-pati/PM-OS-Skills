@@ -1,0 +1,1 @@
+../../.agents/agents/skills/agent.md

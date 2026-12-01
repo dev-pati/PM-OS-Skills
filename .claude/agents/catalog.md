@@ -1,0 +1,1 @@
+../../.agents/agents/catalog/agent.md

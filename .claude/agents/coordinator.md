@@ -1,0 +1,1 @@
+../../.agents/agents/coordinator/agent.md
